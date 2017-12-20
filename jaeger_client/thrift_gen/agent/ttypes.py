@@ -7,6 +7,7 @@
 #
 
 from thrift.Thrift import TType, TMessageType, TException, TApplicationException
+import jaeger.ttypes
 import zipkincore.ttypes
 
 
